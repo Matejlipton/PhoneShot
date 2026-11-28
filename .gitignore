@@ -1,0 +1,14 @@
+# secrets and per-machine state — never commit
+phoneshot-token.txt
+phoneshot-chatid.txt
+
+# build output
+PhoneShot.exe
+
+# local screenshots and logs
+PhoneShots/
+*.png
+*.log
+
+# misc
+Claude outputs/
