@@ -10,5 +10,14 @@ PhoneShots/
 *.png
 *.log
 
-# misc
-Claude outputs/
+# IDEs and editors
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
